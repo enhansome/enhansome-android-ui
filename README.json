@@ -19,7 +19,7 @@
             "open_issues": 9,
             "owner": "skydoves",
             "repo": "landscapist",
-            "stars": 2589,
+            "stars": 2588,
             "topics": [
               "android",
               "compose",
@@ -158,7 +158,7 @@
             "open_issues": 38,
             "owner": "Gurupreet",
             "repo": "ComposeCookBook",
-            "stars": 6894,
+            "stars": 6895,
             "topics": [
               "android",
               "android-ui",
@@ -259,7 +259,7 @@
             "open_issues": 15,
             "owner": "john990",
             "repo": "WaveView",
-            "stars": 1321,
+            "stars": 1320,
             "topics": [
               "animation",
               "canvas",
@@ -410,7 +410,7 @@
             "open_issues": 19,
             "owner": "moagrius",
             "repo": "TileView",
-            "stars": 1452,
+            "stars": 1453,
             "topics": [
               "android",
               "android-layout",
@@ -465,7 +465,7 @@
             "open_issues": 174,
             "owner": "liaohuqiu",
             "repo": "android-Ultra-Pull-To-Refresh",
-            "stars": 9486,
+            "stars": 9485,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:14.296Z"
@@ -655,7 +655,7 @@
             "open_issues": 17,
             "owner": "ogaclejapan",
             "repo": "ArcLayout",
-            "stars": 1352,
+            "stars": 1351,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:14.296Z"
@@ -1417,7 +1417,7 @@
             "id": 20593099,
             "language": "Java",
             "license": "MIT",
-            "last_commit": "2026-11-23T02:16:07Z",
+            "last_commit": "2026-12-01T02:16:36Z",
             "open_issues": 22,
             "owner": "dmytrodanylyk",
             "repo": "circular-progress-button",
@@ -1813,7 +1813,7 @@
             "open_issues": 31,
             "owner": "Frank-Zhu",
             "repo": "PullZoomView",
-            "stars": 2301,
+            "stars": 2300,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:14.296Z"
@@ -2193,7 +2193,7 @@
             "open_issues": 194,
             "owner": "h6ah4i",
             "repo": "android-advancedrecyclerview",
-            "stars": 5305,
+            "stars": 5304,
             "topics": [
               "android",
               "drag-and-drop",
@@ -2290,7 +2290,7 @@
             "open_issues": 3,
             "owner": "afollestad",
             "repo": "drag-select-recyclerview",
-            "stars": 1977,
+            "stars": 1976,
             "topics": [
               "android",
               "androidx",
@@ -2718,7 +2718,7 @@
             "open_issues": 68,
             "owner": "Devlight",
             "repo": "NavigationTabBar",
-            "stars": 4913,
+            "stars": 4912,
             "topics": [
               "android",
               "badge",
@@ -3071,7 +3071,7 @@
             "open_issues": 45,
             "owner": "Manabu-GT",
             "repo": "ExpandableTextView",
-            "stars": 4052,
+            "stars": 4051,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:14.296Z"
@@ -3366,7 +3366,7 @@
             "id": 2407497,
             "language": "Kotlin",
             "license": "MIT",
-            "last_commit": "2026-11-23T00:53:31Z",
+            "last_commit": "2026-12-01T00:54:34Z",
             "open_issues": 18,
             "owner": "MikeOrtiz",
             "repo": "TouchImageView",
@@ -3391,7 +3391,7 @@
             "open_issues": 6,
             "owner": "hdodenhof",
             "repo": "CircleImageView",
-            "stars": 14458,
+            "stars": 14457,
             "topics": [
               "android",
               "imageview",
@@ -4399,7 +4399,7 @@
             "open_issues": 95,
             "owner": "oguzbilgener",
             "repo": "CircularFloatingActionMenu",
-            "stars": 2716,
+            "stars": 2714,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:14.296Z"
@@ -4933,7 +4933,7 @@
             "open_issues": 111,
             "owner": "afollestad",
             "repo": "material-dialogs",
-            "stars": 19525,
+            "stars": 19524,
             "topics": [
               "alert",
               "android",
@@ -5200,7 +5200,7 @@
             "open_issues": 252,
             "owner": "prolificinteractive",
             "repo": "material-calendarview",
-            "stars": 5889,
+            "stars": 5888,
             "topics": [
               "android",
               "calendar",
@@ -5338,7 +5338,7 @@
             "open_issues": 1,
             "owner": "PhilJay",
             "repo": "MPAndroidChart",
-            "stars": 38185,
+            "stars": 38187,
             "topics": [
               "android",
               "chart",
@@ -5398,7 +5398,7 @@
             "open_issues": 69,
             "owner": "daimajia",
             "repo": "AndroidViewAnimations",
-            "stars": 12429,
+            "stars": 12430,
             "topics": [
               "android",
               "animation",
@@ -5787,7 +5787,7 @@
             "open_issues": 85,
             "owner": "airbnb",
             "repo": "lottie-android",
-            "stars": 35785,
+            "stars": 35787,
             "topics": [
               "after-effects",
               "airbnb",
@@ -6215,7 +6215,7 @@
             "open_issues": 7,
             "owner": "skydoves",
             "repo": "TransformationLayout",
-            "stars": 2425,
+            "stars": 2426,
             "topics": [
               "android",
               "android-library",
@@ -6605,7 +6605,7 @@
             "open_issues": 16,
             "owner": "klinker41",
             "repo": "android-slidingactivity",
-            "stars": 1257,
+            "stars": 1258,
             "topics": []
           },
           "first_seen": "2026-08-29T00:04:14.296Z"
@@ -6871,7 +6871,7 @@
             "open_issues": 214,
             "owner": "rey5137",
             "repo": "material",
-            "stars": 5934,
+            "stars": 5933,
             "topics": [
               "android",
               "java",
@@ -6896,7 +6896,7 @@
             "open_issues": 428,
             "owner": "google",
             "repo": "material-design-icons",
-            "stars": 54390,
+            "stars": 54399,
             "topics": [
               "android",
               "icons",
@@ -7052,7 +7052,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:14:22.096Z",
+    "last_updated": "2026-12-01T06:01:28.688Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Android UI/UX libraries",
@@ -7064,7 +7064,7 @@
       "open_issues": 44,
       "owner": "wasabeef",
       "repo": "awesome-android-ui",
-      "stars": 58730,
+      "stars": 58749,
       "topics": [
         "android",
         "awesome",
